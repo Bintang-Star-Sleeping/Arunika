@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arunika | Beachfront Resort & Villa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: #fdfcfaf0; /* Sangat terang, warna pasir putih */
+            color: #2c312e; /* Abu-abu gelap natural */
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .glass-nav { 
+            background: rgba(253, 252, 250, 0.75); 
+            backdrop-filter: blur(20px); 
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05); 
+        }
+        
+        /* Animasi Transisi Halus */
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade { opacity: 0; animation: fadeInUp 0.8s ease-out forwards; }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        
+        /* Efek Hover Kartu ala Apple */
+        .card-hover { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.08), 0 10px 20px -5px rgba(0, 0, 0, 0.04); 
+        }
+    </style>
+</head>
+<body id="page-body">
+    
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="#beranda" class="text-2xl font-bold tracking-widest uppercase text-[#c27c5e]">Arunika</a>
+            <div class="hidden md:flex space-x-10 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2c312e]/60">
+                <a href="#beranda" class="hover:text-[#c27c5e] transition-colors">Beranda</a>
+                <a href="#tentang" class="hover:text-[#c27c5e] transition-colors">Tentang</a>
+                <a href="#kamar" class="hover:text-[#c27c5e] transition-colors">Vila & Kabin</a>
+                <a href="#fasilitas" class="hover:text-[#c27c5e] transition-colors">Fasilitas</a>
+            </div>
+            <a href="https://wa.me/6289513363368" target="_blank" class="hidden md:block px-6 py-2.5 bg-[#2c312e] text-white text-[10px] font-bold uppercase tracking-widest rounded-full hover:bg-[#c27c5e] transition-colors">Reservasi</a>
+            <button class="md:hidden text-[#2c312e]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </nav>
+
+    <header id="beranda" class="min-h-screen flex flex-col justify-center items-center text-center px-6 relative overflow-hidden">
+        <div class="absolute inset-0 z-0" style="background-image: linear-gradient(to bottom, rgba(253, 252, 250, 0.2), rgba(253, 252, 250, 0.95)), url('https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=2070&auto=format&fit=crop'); background-size: cover; background-position: center;"></div>
+        
+        <div class="z-10 animate-fade mt-20">
+            <span class="text-xs uppercase tracking-[0.4em] text-[#c27c5e] mb-6 block font-semibold">Beachfront Resort</span>
+            <h1 class="text-5xl md:text-7xl mb-6 text-[#2c312e] leading-tight">Menyapa Pagi dari <br>Tepi Pantai</h1>
+            <p class="max-w-xl mx-auto text-lg font-light text-[#2c312e]/70 mb-12 leading-relaxed">Bangun dengan suara deburan ombak dan nikmati kedamaian di penginapan privat dengan pemandangan laut tanpa batas.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#kamar" class="px-10 py-4 bg-[#c27c5e] text-white rounded-full text-[11px] font-bold tracking-[0.2em] hover:bg-[#a6654a] transition-all shadow-xl uppercase">Lihat Penginapan</a>
+                <a href="#tentang" class="px-10 py-4 bg-white text-[#2c312e] rounded-full text-[11px] font-bold tracking-[0.2em] hover:bg-gray-50 transition-all shadow-xl uppercase">Jelajahi Arunika</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="tentang" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto text-center animate-fade delay-100">
+            <h2 class="text-3xl md:text-5xl mb-10 text-[#2c312e]">Harmoni Alam dan Kenyamanan</h2>
+            <div class="grid md:grid-cols-2 gap-16 text-left items-center mt-16">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?q=80&w=1000&auto=format&fit=crop" alt="Arunika Interior" class="rounded-3xl shadow-lg w-full h-[500px] object-cover">
+                </div>
+                <div>
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-[#c27c5e] mb-4 block font-bold">Filosofi Kami</span>
+                    <p class="text-lg leading-relaxed font-light text-gray-600 mb-6">
+                        <strong class="font-medium text-[#2c312e]">Arunika</strong> dirancang sebagai tempat peristirahatan di mana laut menjadi halaman depan Anda. Kami memadukan arsitektur tropis minimalis dengan fasilitas modern berbintang.
+                    </p>
+                    <p class="text-lg leading-relaxed font-light text-gray-600">
+                        Setiap vila dan kabin kami diorientasikan untuk menangkap cahaya matahari terbit yang sempurna, memberikan Anda privasi total, dan akses langsung ke pasir putih hanya dalam beberapa langkah.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kamar" class="py-24 px-6 bg-[#fdfcfaf0]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 animate-fade delay-100">
+                <span class="text-xs uppercase tracking-[0.3em] text-[#c27c5e] mb-4 block">Akomodasi</span>
+                <h2 class="text-4xl md:text-5xl text-[#2c312e]">Temukan Ruang Anda</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white rounded-[2rem] p-4 shadow-sm border border-gray-100 card-hover animate-fade delay-100 group">
+                    <div class="overflow-hidden rounded-3xl mb-6 relative h-72">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop" alt="Ocean Cabin" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="px-4 pb-4">
+                        <div class="flex justify-between items-end mb-3">
+                            <h3 class="text-2xl text-[#2c312e]">Ocean Cabin</h3>
+                            <span class="text-xs font-bold tracking-widest text-[#c27c5e]">Kapasitas: 2 Pax</span>
+                        </div>
+                        <p class="text-sm font-light text-gray-500 mb-6 line-clamp-2">Kabin kayu estetis berkonsep studio dengan dinding kaca menghadap laut dan balkon privat.</p>
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <span class="font-semibold text-[#2c312e]">Rp 1.200.000 <span class="font-light text-xs text-gray-400">/malam</span></span>
+                            <a href="https://wa.me/6289513363368" target="_blank" class="text-[10px] uppercase font-bold tracking-widest text-[#c27c5e] hover:text-[#2c312e] transition-colors">Booking</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-[2rem] p-4 shadow-sm border border-gray-100 card-hover animate-fade delay-200 group">
+                    <div class="overflow-hidden rounded-3xl mb-6 relative h-72">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-[#2c312e] text-[9px] uppercase tracking-widest px-4 py-2 z-10 rounded-full font-bold shadow-sm">Paling Diminati</div>
+                        <img src="https://images.unsplash.com/photo-1610641818989-c2051b5e2cfd?q=80&w=800&auto=format&fit=crop" alt="Sunrise Villa" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="px-4 pb-4">
+                        <div class="flex justify-between items-end mb-3">
+                            <h3 class="text-2xl text-[#2c312e]">Sunrise Villa</h3>
+                            <span class="text-xs font-bold tracking-widest text-[#c27c5e]">Kapasitas: 4 Pax</span>
+                        </div>
+                        <p class="text-sm font-light text-gray-500 mb-6 line-clamp-2">Vila dua kamar tidur dengan kolam renang pribadi kecil (*plunge pool*) dan ruang keluarga terbuka.</p>
+                        <div class="flex justify-between items-center border-t border-gray-100 pt-4">
+                            <span class="font-semibold text-[#2c312e]">Rp 2.800.000 <span class="font-light text-xs text-gray-400">/malam</span></span>
+                            <a href="https://wa.me/6289513363368" target="_blank" class="text-[10px] uppercase font-bold tracking-widest text-[#c27c5e] hover:text-[#2c312e] transition-colors">Booking</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#2c312e] text-white rounded-[2rem] p-4 shadow-xl card-hover animate-fade delay-300 group">
+                    <div class="overflow-hidden rounded-3xl mb-6 relative h-72">
+                        <div class="absolute top-4 left-4 bg-[#c27c5e] text-white text-[9px] uppercase tracking-widest px-4 py-2 z-10 rounded-full font-bold shadow-sm">Premium</div>
+                        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=800&auto=format&fit=crop" alt="Arunika Suite" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 opacity-90">
+                    </div>
+                    <div class="px-4 pb-4">
+                        <div class="flex justify-between items-end mb-3">
+                            <h3 class="text-2xl">Arunika Suite</h3>
+                            <span class="text-xs font-bold tracking-widest text-white/70">Kapasitas: 6 Pax</span>
+                        </div>
+                        <p class="text-sm font-light text-white/60 mb-6 line-clamp-2">Akomodasi termewah kami dengan tiga kamar, akses pantai VIP, dan layanan *butler* pribadi 24 jam.</p>
+                        <div class="flex justify-between items-center border-t border-white/20 pt-4">
+                            <span class="font-semibold">Rp 5.500.000 <span class="font-light text-xs text-white/50">/malam</span></span>
+                            <a href="https://wa.me/6289513363368" target="_blank" class="text-[10px] uppercase font-bold tracking-widest text-white hover:text-[#c27c5e] transition-colors">Booking</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fasilitas" class="py-24 px-6 bg-white border-y border-gray-100">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl mb-12 text-[#2c312e] text-center">Fasilitas Resort</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6">
+                    <div class="w-12 h-12 mx-auto mb-4 text-[#c27c5e]">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                    </div>
+                    <h4 class="font-semibold text-[#2c312e] mb-2">Private Beach</h4>
+                    <p class="text-xs text-gray-500 font-light">Akses eksklusif hanya untuk tamu penginapan.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-12 h-12 mx-auto mb-4 text-[#c27c5e]">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    </div>
+                    <h4 class="font-semibold text-[#2c312e] mb-2">High-Speed WiFi</h4>
+                    <p class="text-xs text-gray-500 font-light">Koneksi stabil di seluruh area resor.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-12 h-12 mx-auto mb-4 text-[#c27c5e]">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <h4 class="font-semibold text-[#2c312e] mb-2">Oceanfront Dining</h4>
+                    <p class="text-xs text-gray-500 font-light">Restoran dengan pemandangan laut 180 derajat.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-12 h-12 mx-auto mb-4 text-[#c27c5e]">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h4 class="font-semibold text-[#2c312e] mb-2">Spa & Wellness</h4>
+                    <p class="text-xs text-gray-500 font-light">Layanan pijat tradisional di pinggir pantai.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-16 px-6 text-center border-t border-gray-100">
+        <h2 class="text-3xl text-[#2c312e] mb-6">Mulai Rencanakan Liburan Anda</h2>
+        <a href="https://wa.me/6289513363368" target="_blank" class="inline-flex items-center space-x-2 px-10 py-4 bg-[#c27c5e] text-white rounded-full text-[11px] font-bold tracking-[0.2em] hover:bg-[#a6654a] transition-all uppercase mb-16">
+            <span>Hubungi via WhatsApp</span>
+        </a>
+        <div class="text-[10px] font-bold uppercase tracking-[0.3em] text-gray-400">
+            &copy; 2026 Arunika Beachfront Resort. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const body = document.getElementById("page-body");
+            
+            // Animasi untuk scroll links internal
+            const internalLinks = document.querySelectorAll("a[href^='#']");
+            internalLinks.forEach(link => {
+                link.addEventListener("click", function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute("href").substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop,
+                            behavior: "smooth"
+                        });
+                    }
+                });
+            });
+
+            // Animasi Bfcache / Pindah Halaman external (jika ada halaman lain nantinya)
+            const extLinks = document.querySelectorAll("a:not([href^='#']):not([target='_blank'])");
+            extLinks.forEach(link => {
+                link.addEventListener("click", function(e) {
+                    e.preventDefault(); 
+                    const targetUrl = this.getAttribute("href");
+                    body.style.opacity = "0";
+                    body.style.transform = "scale(0.98)";
+                    setTimeout(() => { window.location.href = targetUrl; }, 400);
+                });
+            });
+        });
+
+        // Anti-blank saat pencet tombol back di browser
+        window.addEventListener('pageshow', function (event) {
+            const body = document.getElementById("page-body");
+            if (body) {
+                body.style.opacity = "1";
+                body.style.transform = "scale(1)";
+            }
+        });
+    </script>
+</body>
+</html>
