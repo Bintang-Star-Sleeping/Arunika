@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arunika Suite | Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #2c312e; color: #ffffff; transition: opacity 0.4s ease, transform 0.4s ease; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .glass-nav { background: rgba(44, 49, 46, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade { opacity: 0; animation: fadeInUp 0.8s ease-out forwards; }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+    </style>
+</head>
+<body id="page-body">
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex-1">
+                <a href="index.html#kamar" class="nav-link group inline-flex items-center space-x-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/60 hover:text-white transition-all">
+                    <svg class="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="hidden sm:inline">Kembali</span>
+                </a>
+            </div>
+            <a href="index.html" class="text-2xl font-bold tracking-widest uppercase text-center flex-1 text-white nav-link">Arunika</a>
+            <div class="flex-1 text-right">
+                <a href="https://wa.me/6289513363368?text=Halo%20Arunika,%20saya%20ingin%20reservasi%20Arunika%20Suite" target="_blank" class="hidden sm:inline-block px-6 py-2.5 bg-[#c27c5e] text-white text-[10px] font-bold uppercase tracking-widest rounded-full hover:bg-[#a6654a] transition-colors">Reservasi VIP</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="h-[70vh] flex flex-col justify-end pb-12 items-center text-center px-6 relative overflow-hidden">
+        <div class="absolute inset-0 z-0" style="background-image: linear-gradient(to top, rgba(44, 49, 46, 1) 0%, rgba(44, 49, 46, 0) 100%), url('https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=1920&auto=format&fit=crop'); background-size: cover; background-position: center; opacity: 0.8;"></div>
+        <div class="z-10 animate-fade">
+            <div class="inline-block bg-[#c27c5e] text-white text-[9px] uppercase tracking-widest px-4 py-2 mb-4 rounded-full font-bold shadow-sm">Koleksi Premium</div>
+            <h1 class="text-5xl md:text-7xl mb-4 text-white">Arunika Suite</h1>
+            <p class="text-xl font-light text-white/60">Rp 5.500.000 / malam</p>
+        </div>
+    </header>
+
+    <section class="py-16 px-6 max-w-4xl mx-auto">
+        <div class="text-center mb-16 animate-fade delay-100">
+            <p class="text-xl leading-relaxed font-light text-white/80">
+                Puncak kemewahan di Arunika. Suite seluas 250m² ini dirancang khusus untuk Anda yang mengutamakan privasi absolut. Nikmati akses langsung ke area pantai privat, berenang di *infinity pool* Anda sendiri, dan biarkan *butler* pribadi kami mengurus segala kebutuhan Anda selama 24 jam.
+            </p>
+        </div>
+
+        <div class="bg-white/5 p-10 rounded-[2rem] backdrop-blur-md border border-white/10 mb-12 animate-fade delay-200">
+            <h3 class="text-2xl mb-8 border-b border-white/10 pb-4 text-[#c27c5e]">Layanan & Fasilitas VIP</h3>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 text-sm font-light text-white/80">
+                <div class="flex items-center space-x-3"><span class="text-[#c27c5e]">✦</span> <span>3 Kamar Tidur Mewah</span></div>
+                <div class="flex items-center space-x-3"><span class="text-[#c27c5e]">✦</span> <span>Private Infinity Pool</span></div>
+                <div class="flex items-center space-x-3"><span class="text-[#c27c5e]">✦</span> <span>24/7 Personal Butler</span></div>
+                <div class="flex items-center space-x-3"><span class="text-[#c27c5e]">✦</span> <span>In-Villa Breakfast</span></div>
+                <div class="flex items-center space-x-3"><span class="text-[#c27c5e]">✦</span> <span>Premium Amenities</span></div>
+                <div class="flex items-center space-x-3"><span class="text-[#c27c5e]">✦</span> <span>VIP Airport Transfer</span></div>
+            </div>
+        </div>
+
+        <div class="text-center animate-fade delay-200">
+            <a href="https://wa.me/6289513363368?text=Halo%20Arunika,%20saya%20tertarik%20dengan%20layanan%20Premium%20Arunika%20Suite" target="_blank" class="inline-block px-12 py-4 bg-white text-[#2c312e] rounded-full text-[11px] font-bold tracking-[0.2em] hover:bg-gray-200 transition-all shadow-xl uppercase">Hubungi Concierge</a>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const body = document.getElementById("page-body");
+            const links = document.querySelectorAll(".nav-link");
+            links.forEach(link => {
+                link.addEventListener("click", function(e) {
+                    e.preventDefault(); const targetUrl = this.getAttribute("href");
+                    body.style.opacity = "0"; body.style.transform = "scale(0.98)";
+                    setTimeout(() => { window.location.href = targetUrl; }, 400);
+                });
+            });
+        });
+        window.addEventListener('pageshow', (event) => {
+            const body = document.getElementById("page-body");
+            if (body) { body.style.opacity = "1"; body.style.transform = "scale(1)"; }
+        });
+    </script>
+</body>
+</html>
